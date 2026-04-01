@@ -1,3 +1,11 @@
-.kg-class{
-  background-color:blue;
+.kg-item{
+  background-color: khaki;
+}
+.kg-span{
+  font-weight: 500;
+  color: orangered;
+}
+.food-heading{
+  background-color: silver;
+  color: brown;
 }
